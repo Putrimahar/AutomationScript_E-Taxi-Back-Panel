@@ -1,0 +1,16 @@
+{
+  "name": "automation_back-panel",
+  "version": "1.0.0",
+  "description": "Automation Cypress",
+  "license": "ISC",
+  "author": "E-Taxi Back Panel",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "cypress-open": "npx cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^15.13.0"
+  }
+}
